@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aula Dr. Goyzueta · Medicina general</title>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ===================== APP PAGE ===================== -->
+  <div id="app-page">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand" onclick="goCatalog()">
+          <div class="brand-mark"><div class="brand-mark-inner"></div></div>
+          <div class="brand-text">
+            <div class="brand-name">Aula Dr. Goyzueta</div>
+            <div class="brand-sub">Medicina general</div>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <span class="nav-link" onclick="goCatalog()">Cursos</span>
+          <span class="nav-link">Rutas clínicas</span>
+          <span class="nav-link">Sobre el docente</span>
+        </nav>
+        <div class="search-wrap">
+          <input id="search-input" class="search-input" placeholder="Buscar un curso, tema o sistema…" oninput="onQuery(this.value)" />
+          <div class="search-icon-circle"></div>
+          <div class="search-icon-handle"></div>
+        </div>
+        <div id="auth-zone" class="auth-zone"></div>
+      </div>
+    </header>
+
+    <main id="screen-content"></main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© 2026 Aula Dr. Goyzueta · Contenido educativo, no reemplaza el criterio clínico.</span>
+        <div class="footer-links">
+          <a href="#cursos">Cursos</a><a href="#cursos">Términos</a><a href="#cursos">Privacidad</a><a href="#cursos">Contacto</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===================== AUTH PAGE ===================== -->
+  <div id="auth-page" class="auth-page hidden">
+    <div class="auth-left">
+      <div class="brand" onclick="goCatalog()">
+        <div class="brand-mark"><div class="brand-mark-inner"></div></div>
+        <div class="brand-text"><div class="brand-name">Aula Dr. Goyzueta</div></div>
+      </div>
+      <div class="auth-quote-wrap">
+        <div class="auth-photo">
+          <div class="icon-tile icon-tile-lg icon-tile-dark">
+            <div class="icon-badge"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.2" r="4"/><path d="M4 20c0-4.2 4-6.4 8-6.4s8 2.2 8 6.4"/></svg></div>
+            <span class="icon-caption">Foto de clase práctica</span>
+          </div>
+        </div>
+        <p class="auth-quote">"Al estudiante no le falta información: le falta un orden para pensar frente al paciente."</p>
+        <div class="auth-quote-author">Dr. Goyzueta · Médico cirujano</div>
+      </div>
+      <div class="auth-note">Tres cursos base son gratuitos y siempre lo serán.</div>
+    </div>
+    <div class="auth-right">
+      <div id="auth-form-wrap"></div>
+    </div>
+  </div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
